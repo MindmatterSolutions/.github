@@ -1,4 +1,4 @@
-## Hi there 👋
+## Welcome to Mindmatter Solutions 👋
 
 <!--
 
@@ -10,3 +10,7 @@
 🍿 Fun facts - what does your team eat for breakfast?
 🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -->
+Where minds matter to address matters of mind.
+
+### About Us
+We are a company who create solutions tailored to your requirements. We use modern toolchains to provide solutions that scale
